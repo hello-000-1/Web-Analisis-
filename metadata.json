@@ -1,0 +1,5 @@
+{
+  "name": "NetViz AI - Visualizador de Webs",
+  "description": "Una herramienta avanzada impulsada por Gemini 3 Pro para analizar y visualizar cualquier sitio web mediante IA y búsqueda en tiempo real.",
+  "requestFramePermissions": []
+}
